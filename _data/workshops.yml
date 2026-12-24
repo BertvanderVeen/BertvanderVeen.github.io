@@ -10,6 +10,14 @@
   links:
     Materials: https://github.com/BertvanderVeen/Oikos2026
 
+- title: "GLLVMs: Advanced multivariate analysis of ecological communities in R"
+  year: 2026
+  date: 7–10 July 2026
+  host: Physalia courses
+  links:
+    Materials: https://github.com/BertvanderVeen/GLLVM-workshop
+    Course: https://www.physalia-courses.org/courses-workshops/gllvm/
+
 - title: Generalized Linear Models as a unified framework for data analysis in R
   year: 2026
   date: 25–29 May 2026
@@ -83,14 +91,6 @@
   location: Hokkaido, Japan
   role: Lecturer
 
-- title: Demonstration of the gllvm R-package
-  year: 2023
-  date: 10 November 2023
-  host: University of Antwerp
-  location: online
-  links:
-    Materials: https://github.com/BertvanderVeen/Antwerp2023
-
 - title: Model-based ordination with the gllvm R-package
   year: 2023
   date: 26–27 April 2023
@@ -98,6 +98,14 @@
   location: Uppsala, Sweden
   links:
     Materials: https://github.com/BertvanderVeen/Uppsala_2023
+
+- title: Demonstration of the gllvm R-package
+  year: 2022
+  date: 10 November 2022
+  host: University of Antwerp
+  location: online
+  links:
+    Materials: https://github.com/BertvanderVeen/Antwerp2023
 
 - title: Statistical Quantification of Individual Differences (SQuID) workshop
   year: 2022

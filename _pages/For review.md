@@ -18,8 +18,9 @@ Journals I have previously reviewed for include:
 - Biosphere
 - Computational Statistics
 - Ecography
-- Journal of Raptor Ecology
+- Journal of Raptor Research
 - Journal of the American Statistical Association
+- Journal of Vegetation Science
 - Methods in Ecology and Evolution
 - Nature Communications
 - PCI Evolutionary Biology

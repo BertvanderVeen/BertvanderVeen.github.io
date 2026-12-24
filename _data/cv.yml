@@ -12,10 +12,10 @@ cv:
       username: BertvanderVeen
     - network: LinkedIn
       username: bert-van-der-veen-b143a64b
-    - network: Goole Scholar
+    - network: Google Scholar
       username: uu2z7LAAAAAJ
     - network: ORCID
-    - username: 0000-0003-2263-3880
+      username: 0000-0003-2263-3880
 
   sections:
     Education:
@@ -51,8 +51,16 @@ cv:
       - company: University of Bayreuth
         position: Akademischer Rat auf Zeit
         location: Bayreuth (DE)
-        start_date: 2025
+        start_date: 2026
         end_date: null
+        highlights:
+          - Chair of Plant ecology
+
+      - company: University of Bayreuth
+        position: Postdoctoral Researcher
+        location: Bayreuth (DE)
+        start_date: 2025
+        end_date: 2026
         highlights:
           - Chair of Plant ecology
 
